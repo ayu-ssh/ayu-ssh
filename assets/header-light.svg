@@ -1,0 +1,643 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-label="Ayush Patil — Distributed Systems, Data Pipelines, Applied AI/ML">
+  <title>AYUSH PATIL — Distributed Systems, Data Pipelines, Applied AI/ML</title>
+  <desc>Minimalist Nothing OS–inspired profile header with a dot-matrix Glyph-animated wordmark, flanking segmented Glyph bars, scanning rule, and telemetry strip.</desc>
+
+  <defs>
+    <pattern id="dot-grid-light" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="0.7" fill="#E4E4E7"/>
+    </pattern>
+    <clipPath id="frame-clip-light">
+      <rect x="0.5" y="0.5" width="959" height="219" rx="6" ry="6"/>
+    </clipPath>
+    <clipPath id="rule-clip-light">
+      <rect x="127" y="150" width="706" height="6"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    }
+    .micro {
+      font-size: 9px;
+      letter-spacing: 0.15em;
+      fill: #71717A;
+    }
+    .subtitle {
+      font-size: 10.75px;
+      letter-spacing: 0.18em;
+      fill: #3F3F46;
+      font-weight: 500;
+    }
+    .telemetry {
+      font-size: 9.25px;
+      letter-spacing: 0.09em;
+      fill: #71717A;
+    }
+    .telemetry-strong {
+      font-size: 9.25px;
+      letter-spacing: 0.09em;
+      fill: #0A0A0B;
+      font-weight: 500;
+    }
+
+    /* Nothing OS Glyph dot-matrix wave across AYUSH PATIL */
+    .glyph-ch circle {
+      fill: #0A0A0B;
+      opacity: 0.52;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: glyph-wave 6.8s cubic-bezier(0.37, 0, 0.63, 1) infinite;
+    }
+    .gc-0 circle { animation-delay: 0.00s; }
+    .gc-1 circle { animation-delay: 0.19s; }
+    .gc-2 circle { animation-delay: 0.38s; }
+    .gc-3 circle { animation-delay: 0.57s; }
+    .gc-4 circle { animation-delay: 0.76s; }
+    .gc-5 circle { animation-delay: 0.95s; }
+    .gc-6 circle { animation-delay: 1.14s; }
+    .gc-7 circle { animation-delay: 1.33s; }
+    .gc-8 circle { animation-delay: 1.52s; }
+    .gc-9 circle { animation-delay: 1.71s; }
+
+    @keyframes glyph-wave {
+      0%   { opacity: 0.52; transform: scale(0.94); }
+      5%   { opacity: 1; transform: scale(1.14); }
+      14%  { opacity: 0.98; transform: scale(1.0); }
+      42%  { opacity: 0.88; transform: scale(1.0); }
+      62%  { opacity: 0.52; transform: scale(0.94); }
+      100% { opacity: 0.52; transform: scale(0.94); }
+    }
+
+    /* Signature Nothing Red period cursor blinking at end of wordmark */
+    .glyph-cursor {
+      fill: #D71921;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: cursor-glyph 6.8s ease-in-out infinite;
+    }
+    @keyframes cursor-glyph {
+      0%, 24%   { opacity: 0.22; transform: scale(0.86); }
+      29%, 44%  { opacity: 1; transform: scale(1.12); }
+      52%, 58%  { opacity: 0.28; transform: scale(0.92); }
+      64%, 76%  { opacity: 0.95; transform: scale(1.02); }
+      84%, 100% { opacity: 0.22; transform: scale(0.86); }
+    }
+
+    /* Subtle traveling Glyph scan bar beneath the wordmark */
+    .scan-beam {
+      animation: rule-scan 6.8s cubic-bezier(0.42, 0, 0.58, 1) infinite;
+    }
+    @keyframes rule-scan {
+      0%   { transform: translateX(-72px); opacity: 0; }
+      4%   { opacity: 0.9; }
+      34%  { transform: translateX(706px); opacity: 0.9; }
+      38%  { transform: translateX(706px); opacity: 0; }
+      100% { transform: translateX(706px); opacity: 0; }
+    }
+
+    /* Flanking Nothing Phone–style segmented Glyph bars */
+    .gbar {
+      fill: #D4D4D8;
+      animation: gbar-pulse 6.8s ease-in-out infinite;
+    }
+    .gb-l1 { animation-delay: 0.00s; }
+    .gb-l2 { animation-delay: 0.14s; }
+    .gb-l3 { animation-delay: 0.28s; }
+    .gb-r1 { animation-delay: 1.75s; }
+    .gb-r2 { animation-delay: 1.89s; }
+    .gb-r3 { animation-delay: 2.03s; }
+
+    @keyframes gbar-pulse {
+      0%, 100% { fill: #D4D4D8; opacity: 0.55; }
+      6%, 14%  { fill: #0A0A0B; opacity: 0.95; }
+      26%      { fill: #D4D4D8; opacity: 0.55; }
+    }
+
+    /* Top-right miniature Glyph waveform ticks */
+    .mtick {
+      fill: #D4D4D8;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: mtick-pulse 3.4s ease-in-out infinite;
+    }
+    .mt-1 { animation-delay: 0.0s; }
+    .mt-2 { animation-delay: 0.22s; }
+    .mt-3 { animation-delay: 0.44s; }
+    .mt-4 { animation-delay: 0.66s; }
+    .mt-5 { animation-delay: 0.88s; }
+
+    @keyframes mtick-pulse {
+      0%, 100% { fill: #D4D4D8; opacity: 0.5; transform: scaleY(0.75); }
+      25%      { fill: #3F3F46; opacity: 1; transform: scaleY(1.15); }
+      50%      { fill: #D4D4D8; opacity: 0.5; transform: scaleY(0.75); }
+    }
+
+    /* Crisp blinking terminal underscore cursor next to LOC: TERMINAL */
+    .term-cursor {
+      fill: #0A0A0B;
+      animation: term-blink 1.1s steps(1, end) infinite;
+    }
+    @keyframes term-blink {
+      0%, 49%   { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    /* Breathing Nothing Red status indicator in telemetry bar */
+    .status-dot {
+      animation: status-breathe 3.2s ease-in-out infinite;
+    }
+    .status-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: ring-pulse 3.2s ease-out infinite;
+    }
+    @keyframes status-breathe {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+    @keyframes ring-pulse {
+      0% { transform: scale(1); opacity: 0.4; }
+      70% { transform: scale(2.05); opacity: 0; }
+      100% { transform: scale(2.05); opacity: 0; }
+    }
+
+    /* Subtle drifting corner matrix crosshairs */
+    .reticle-pulse {
+      animation: reticle-fade 6.8s ease-in-out infinite;
+    }
+    @keyframes reticle-fade {
+      0%, 100% { opacity: 0.45; }
+      35% { opacity: 0.95; }
+      70% { opacity: 0.45; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .glyph-ch circle, .glyph-cursor, .scan-beam,
+      .gbar, .mtick, .status-dot, .status-ring, .reticle-pulse, .term-cursor {
+        animation: none !important;
+      }
+      .term-cursor { opacity: 1; }
+      .glyph-ch circle { opacity: 1; transform: none; }
+      .glyph-cursor { opacity: 1; transform: none; }
+      .scan-beam { opacity: 0; }
+      .status-ring { opacity: 0; }
+      .status-dot { opacity: 1; }
+    }
+  </style>
+
+  <!-- Clipped Surface & Dot-Matrix Texture -->
+  <g clip-path="url(#frame-clip-light)">
+    <rect x="0" y="0" width="960" height="220" fill="#FAFAFB"/>
+    <rect x="0" y="28" width="960" height="152" fill="url(#dot-grid-light)"/>
+
+    <!-- Minimal Hairline Horizontal Frame Dividers -->
+    <line x1="0" y1="28.5" x2="960" y2="28.5" stroke="#D4D4D8" stroke-width="1"/>
+    <line x1="0" y1="180.5" x2="960" y2="180.5" stroke="#D4D4D8" stroke-width="1"/>
+
+    <!-- Subtle Vertical Edge Rails (Swiss margin lines) -->
+    <line x1="88.5" y1="28.5" x2="88.5" y2="180.5" stroke="#D4D4D8" stroke-width="1" stroke-dasharray="1 4"/>
+    <line x1="871.5" y1="28.5" x2="871.5" y2="180.5" stroke="#D4D4D8" stroke-width="1" stroke-dasharray="1 4"/>
+
+    <!-- Precision Registration Crosshairs -->
+    <g class="reticle-pulse" stroke="#A1A1AA" stroke-width="1">
+      <line x1="84.5" y1="28.5" x2="92.5" y2="28.5"/>
+      <line x1="88.5" y1="24.5" x2="88.5" y2="32.5"/>
+      <line x1="867.5" y1="28.5" x2="875.5" y2="28.5"/>
+      <line x1="871.5" y1="24.5" x2="871.5" y2="32.5"/>
+      <line x1="84.5" y1="180.5" x2="92.5" y2="180.5"/>
+      <line x1="88.5" y1="176.5" x2="88.5" y2="184.5"/>
+      <line x1="867.5" y1="180.5" x2="875.5" y2="180.5"/>
+      <line x1="871.5" y1="176.5" x2="871.5" y2="184.5"/>
+    </g>
+
+    <!-- Corner Micro Brackets -->
+    <g stroke="#A1A1AA" stroke-width="1" fill="none">
+      <polyline points="12,18 12,12 18,12"/>
+      <polyline points="942,12 948,12 948,18"/>
+      <polyline points="12,202 12,208 18,208"/>
+      <polyline points="942,208 948,208 948,202"/>
+    </g>
+
+    <!-- Top Micro Header Strip -->
+    <text x="34" y="18" class="mono micro">SYS // PROFILE</text>
+    <text x="480" y="18" text-anchor="middle" class="mono micro">AYU-SSH</text>
+
+    <!-- Mini Glyph Activity Ticks (Top Right) -->
+    <g aria-hidden="true">
+      <rect class="mtick mt-1" x="846" y="12.5" width="2" height="5" rx="1"/>
+      <rect class="mtick mt-2" x="851" y="11" width="2" height="8" rx="1"/>
+      <rect class="mtick mt-3" x="856" y="12" width="2" height="6" rx="1"/>
+      <rect class="mtick mt-4" x="861" y="10.5" width="2" height="9" rx="1"/>
+      <rect class="mtick mt-5" x="866" y="12.5" width="2" height="5" rx="1"/>
+    </g>
+    <text x="926" y="18" text-anchor="end" class="mono micro">REV.02</text>
+
+    <!-- Flanking Left Nothing-style Vertical Glyph Bars -->
+    <g aria-hidden="true">
+      <rect class="gbar gb-l1" x="46" y="74" width="3" height="16" rx="1.5"/>
+      <rect class="gbar gb-l2" x="46" y="96" width="3" height="24" rx="1.5"/>
+      <rect class="gbar gb-l3" x="46" y="126" width="3" height="12" rx="1.5"/>
+      <!-- Tiny companion guide dots -->
+      <circle cx="47.5" cy="64" r="1.1" fill="#A1A1AA"/>
+      <circle cx="47.5" cy="147" r="1.1" fill="#A1A1AA"/>
+    </g>
+
+    <!-- Flanking Right Nothing-style Vertical Glyph Bars -->
+    <g aria-hidden="true">
+      <rect class="gbar gb-r1" x="911" y="74" width="3" height="12" rx="1.5"/>
+      <rect class="gbar gb-r2" x="911" y="92" width="3" height="24" rx="1.5"/>
+      <rect class="gbar gb-r3" x="911" y="122" width="3" height="16" rx="1.5"/>
+      <!-- Tiny companion guide dots -->
+      <circle cx="912.5" cy="64" r="1.1" fill="#A1A1AA"/>
+      <circle cx="912.5" cy="147" r="1.1" fill="#A1A1AA"/>
+    </g>
+
+    <!-- Inner Identity Index Label -->
+    <text x="127" y="51" class="mono micro">01 / IDENTITY</text>
+    <text x="833" y="51" text-anchor="end" class="mono micro">GLYPH // MATRIX</text>
+
+    <!-- Dot-Matrix Display Heading: AYUSH PATIL (Glyph-animated per letter) -->
+    <g aria-label="AYUSH PATIL">
+      <g fill="#EBEBEF">
+        <circle cx="130.6" cy="70.0" r="1.99"/>
+        <circle cx="173.0" cy="70.0" r="1.99"/>
+        <circle cx="141.2" cy="80.6" r="1.99"/>
+        <circle cx="151.8" cy="80.6" r="1.99"/>
+        <circle cx="162.4" cy="80.6" r="1.99"/>
+        <circle cx="141.2" cy="91.2" r="1.99"/>
+        <circle cx="151.8" cy="91.2" r="1.99"/>
+        <circle cx="162.4" cy="91.2" r="1.99"/>
+        <circle cx="141.2" cy="112.4" r="1.99"/>
+        <circle cx="151.8" cy="112.4" r="1.99"/>
+        <circle cx="162.4" cy="112.4" r="1.99"/>
+        <circle cx="141.2" cy="123.0" r="1.99"/>
+        <circle cx="151.8" cy="123.0" r="1.99"/>
+        <circle cx="162.4" cy="123.0" r="1.99"/>
+        <circle cx="141.2" cy="133.6" r="1.99"/>
+        <circle cx="151.8" cy="133.6" r="1.99"/>
+        <circle cx="162.4" cy="133.6" r="1.99"/>
+        <circle cx="211.2" cy="70.0" r="1.99"/>
+        <circle cx="221.8" cy="70.0" r="1.99"/>
+        <circle cx="232.4" cy="70.0" r="1.99"/>
+        <circle cx="211.2" cy="80.6" r="1.99"/>
+        <circle cx="221.8" cy="80.6" r="1.99"/>
+        <circle cx="232.4" cy="80.6" r="1.99"/>
+        <circle cx="200.6" cy="91.2" r="1.99"/>
+        <circle cx="221.8" cy="91.2" r="1.99"/>
+        <circle cx="243.0" cy="91.2" r="1.99"/>
+        <circle cx="200.6" cy="101.8" r="1.99"/>
+        <circle cx="211.2" cy="101.8" r="1.99"/>
+        <circle cx="232.4" cy="101.8" r="1.99"/>
+        <circle cx="243.0" cy="101.8" r="1.99"/>
+        <circle cx="200.6" cy="112.4" r="1.99"/>
+        <circle cx="211.2" cy="112.4" r="1.99"/>
+        <circle cx="232.4" cy="112.4" r="1.99"/>
+        <circle cx="243.0" cy="112.4" r="1.99"/>
+        <circle cx="200.6" cy="123.0" r="1.99"/>
+        <circle cx="211.2" cy="123.0" r="1.99"/>
+        <circle cx="232.4" cy="123.0" r="1.99"/>
+        <circle cx="243.0" cy="123.0" r="1.99"/>
+        <circle cx="200.6" cy="133.6" r="1.99"/>
+        <circle cx="211.2" cy="133.6" r="1.99"/>
+        <circle cx="232.4" cy="133.6" r="1.99"/>
+        <circle cx="243.0" cy="133.6" r="1.99"/>
+        <circle cx="281.1" cy="70.0" r="1.99"/>
+        <circle cx="291.7" cy="70.0" r="1.99"/>
+        <circle cx="302.3" cy="70.0" r="1.99"/>
+        <circle cx="281.1" cy="80.6" r="1.99"/>
+        <circle cx="291.7" cy="80.6" r="1.99"/>
+        <circle cx="302.3" cy="80.6" r="1.99"/>
+        <circle cx="281.1" cy="91.2" r="1.99"/>
+        <circle cx="291.7" cy="91.2" r="1.99"/>
+        <circle cx="302.3" cy="91.2" r="1.99"/>
+        <circle cx="281.1" cy="101.8" r="1.99"/>
+        <circle cx="291.7" cy="101.8" r="1.99"/>
+        <circle cx="302.3" cy="101.8" r="1.99"/>
+        <circle cx="281.1" cy="112.4" r="1.99"/>
+        <circle cx="291.7" cy="112.4" r="1.99"/>
+        <circle cx="302.3" cy="112.4" r="1.99"/>
+        <circle cx="281.1" cy="123.0" r="1.99"/>
+        <circle cx="291.7" cy="123.0" r="1.99"/>
+        <circle cx="302.3" cy="123.0" r="1.99"/>
+        <circle cx="270.5" cy="133.6" r="1.99"/>
+        <circle cx="312.9" cy="133.6" r="1.99"/>
+        <circle cx="340.5" cy="70.0" r="1.99"/>
+        <circle cx="351.1" cy="80.6" r="1.99"/>
+        <circle cx="361.7" cy="80.6" r="1.99"/>
+        <circle cx="372.3" cy="80.6" r="1.99"/>
+        <circle cx="382.9" cy="80.6" r="1.99"/>
+        <circle cx="351.1" cy="91.2" r="1.99"/>
+        <circle cx="361.7" cy="91.2" r="1.99"/>
+        <circle cx="372.3" cy="91.2" r="1.99"/>
+        <circle cx="382.9" cy="91.2" r="1.99"/>
+        <circle cx="340.5" cy="101.8" r="1.99"/>
+        <circle cx="382.9" cy="101.8" r="1.99"/>
+        <circle cx="340.5" cy="112.4" r="1.99"/>
+        <circle cx="351.1" cy="112.4" r="1.99"/>
+        <circle cx="361.7" cy="112.4" r="1.99"/>
+        <circle cx="372.3" cy="112.4" r="1.99"/>
+        <circle cx="340.5" cy="123.0" r="1.99"/>
+        <circle cx="351.1" cy="123.0" r="1.99"/>
+        <circle cx="361.7" cy="123.0" r="1.99"/>
+        <circle cx="372.3" cy="123.0" r="1.99"/>
+        <circle cx="382.9" cy="133.6" r="1.99"/>
+        <circle cx="421.1" cy="70.0" r="1.99"/>
+        <circle cx="431.7" cy="70.0" r="1.99"/>
+        <circle cx="442.3" cy="70.0" r="1.99"/>
+        <circle cx="421.1" cy="80.6" r="1.99"/>
+        <circle cx="431.7" cy="80.6" r="1.99"/>
+        <circle cx="442.3" cy="80.6" r="1.99"/>
+        <circle cx="421.1" cy="91.2" r="1.99"/>
+        <circle cx="431.7" cy="91.2" r="1.99"/>
+        <circle cx="442.3" cy="91.2" r="1.99"/>
+        <circle cx="421.1" cy="112.4" r="1.99"/>
+        <circle cx="431.7" cy="112.4" r="1.99"/>
+        <circle cx="442.3" cy="112.4" r="1.99"/>
+        <circle cx="421.1" cy="123.0" r="1.99"/>
+        <circle cx="431.7" cy="123.0" r="1.99"/>
+        <circle cx="442.3" cy="123.0" r="1.99"/>
+        <circle cx="421.1" cy="133.6" r="1.99"/>
+        <circle cx="431.7" cy="133.6" r="1.99"/>
+        <circle cx="442.3" cy="133.6" r="1.99"/>
+        <circle cx="556.7" cy="70.0" r="1.99"/>
+        <circle cx="524.9" cy="80.6" r="1.99"/>
+        <circle cx="535.5" cy="80.6" r="1.99"/>
+        <circle cx="546.1" cy="80.6" r="1.99"/>
+        <circle cx="524.9" cy="91.2" r="1.99"/>
+        <circle cx="535.5" cy="91.2" r="1.99"/>
+        <circle cx="546.1" cy="91.2" r="1.99"/>
+        <circle cx="556.7" cy="101.8" r="1.99"/>
+        <circle cx="524.9" cy="112.4" r="1.99"/>
+        <circle cx="535.5" cy="112.4" r="1.99"/>
+        <circle cx="546.1" cy="112.4" r="1.99"/>
+        <circle cx="556.7" cy="112.4" r="1.99"/>
+        <circle cx="524.9" cy="123.0" r="1.99"/>
+        <circle cx="535.5" cy="123.0" r="1.99"/>
+        <circle cx="546.1" cy="123.0" r="1.99"/>
+        <circle cx="556.7" cy="123.0" r="1.99"/>
+        <circle cx="524.9" cy="133.6" r="1.99"/>
+        <circle cx="535.5" cy="133.6" r="1.99"/>
+        <circle cx="546.1" cy="133.6" r="1.99"/>
+        <circle cx="556.7" cy="133.6" r="1.99"/>
+        <circle cx="584.3" cy="70.0" r="1.99"/>
+        <circle cx="626.7" cy="70.0" r="1.99"/>
+        <circle cx="594.9" cy="80.6" r="1.99"/>
+        <circle cx="605.5" cy="80.6" r="1.99"/>
+        <circle cx="616.1" cy="80.6" r="1.99"/>
+        <circle cx="594.9" cy="91.2" r="1.99"/>
+        <circle cx="605.5" cy="91.2" r="1.99"/>
+        <circle cx="616.1" cy="91.2" r="1.99"/>
+        <circle cx="594.9" cy="112.4" r="1.99"/>
+        <circle cx="605.5" cy="112.4" r="1.99"/>
+        <circle cx="616.1" cy="112.4" r="1.99"/>
+        <circle cx="594.9" cy="123.0" r="1.99"/>
+        <circle cx="605.5" cy="123.0" r="1.99"/>
+        <circle cx="616.1" cy="123.0" r="1.99"/>
+        <circle cx="594.9" cy="133.6" r="1.99"/>
+        <circle cx="605.5" cy="133.6" r="1.99"/>
+        <circle cx="616.1" cy="133.6" r="1.99"/>
+        <circle cx="654.3" cy="80.6" r="1.99"/>
+        <circle cx="664.9" cy="80.6" r="1.99"/>
+        <circle cx="686.1" cy="80.6" r="1.99"/>
+        <circle cx="696.7" cy="80.6" r="1.99"/>
+        <circle cx="654.3" cy="91.2" r="1.99"/>
+        <circle cx="664.9" cy="91.2" r="1.99"/>
+        <circle cx="686.1" cy="91.2" r="1.99"/>
+        <circle cx="696.7" cy="91.2" r="1.99"/>
+        <circle cx="654.3" cy="101.8" r="1.99"/>
+        <circle cx="664.9" cy="101.8" r="1.99"/>
+        <circle cx="686.1" cy="101.8" r="1.99"/>
+        <circle cx="696.7" cy="101.8" r="1.99"/>
+        <circle cx="654.3" cy="112.4" r="1.99"/>
+        <circle cx="664.9" cy="112.4" r="1.99"/>
+        <circle cx="686.1" cy="112.4" r="1.99"/>
+        <circle cx="696.7" cy="112.4" r="1.99"/>
+        <circle cx="654.3" cy="123.0" r="1.99"/>
+        <circle cx="664.9" cy="123.0" r="1.99"/>
+        <circle cx="686.1" cy="123.0" r="1.99"/>
+        <circle cx="696.7" cy="123.0" r="1.99"/>
+        <circle cx="654.3" cy="133.6" r="1.99"/>
+        <circle cx="664.9" cy="133.6" r="1.99"/>
+        <circle cx="686.1" cy="133.6" r="1.99"/>
+        <circle cx="696.7" cy="133.6" r="1.99"/>
+        <circle cx="724.2" cy="80.6" r="1.99"/>
+        <circle cx="745.4" cy="80.6" r="1.99"/>
+        <circle cx="724.2" cy="91.2" r="1.99"/>
+        <circle cx="745.4" cy="91.2" r="1.99"/>
+        <circle cx="724.2" cy="101.8" r="1.99"/>
+        <circle cx="745.4" cy="101.8" r="1.99"/>
+        <circle cx="724.2" cy="112.4" r="1.99"/>
+        <circle cx="745.4" cy="112.4" r="1.99"/>
+        <circle cx="724.2" cy="123.0" r="1.99"/>
+        <circle cx="745.4" cy="123.0" r="1.99"/>
+        <circle cx="783.6" cy="70.0" r="1.99"/>
+        <circle cx="794.2" cy="70.0" r="1.99"/>
+        <circle cx="804.8" cy="70.0" r="1.99"/>
+        <circle cx="815.4" cy="70.0" r="1.99"/>
+        <circle cx="783.6" cy="80.6" r="1.99"/>
+        <circle cx="794.2" cy="80.6" r="1.99"/>
+        <circle cx="804.8" cy="80.6" r="1.99"/>
+        <circle cx="815.4" cy="80.6" r="1.99"/>
+        <circle cx="783.6" cy="91.2" r="1.99"/>
+        <circle cx="794.2" cy="91.2" r="1.99"/>
+        <circle cx="804.8" cy="91.2" r="1.99"/>
+        <circle cx="815.4" cy="91.2" r="1.99"/>
+        <circle cx="783.6" cy="101.8" r="1.99"/>
+        <circle cx="794.2" cy="101.8" r="1.99"/>
+        <circle cx="804.8" cy="101.8" r="1.99"/>
+        <circle cx="815.4" cy="101.8" r="1.99"/>
+        <circle cx="783.6" cy="112.4" r="1.99"/>
+        <circle cx="794.2" cy="112.4" r="1.99"/>
+        <circle cx="804.8" cy="112.4" r="1.99"/>
+        <circle cx="815.4" cy="112.4" r="1.99"/>
+        <circle cx="783.6" cy="123.0" r="1.99"/>
+        <circle cx="794.2" cy="123.0" r="1.99"/>
+        <circle cx="804.8" cy="123.0" r="1.99"/>
+        <circle cx="815.4" cy="123.0" r="1.99"/>
+      </g>
+      <g class="glyph-ch gc-0">
+        <circle cx="141.2" cy="70.0" r="3.55"/>
+        <circle cx="151.8" cy="70.0" r="3.55"/>
+        <circle cx="162.4" cy="70.0" r="3.55"/>
+        <circle cx="130.6" cy="80.6" r="3.55"/>
+        <circle cx="173.0" cy="80.6" r="3.55"/>
+        <circle cx="130.6" cy="91.2" r="3.55"/>
+        <circle cx="173.0" cy="91.2" r="3.55"/>
+        <circle cx="130.6" cy="101.8" r="3.55"/>
+        <circle cx="141.2" cy="101.8" r="3.55"/>
+        <circle cx="151.8" cy="101.8" r="3.55"/>
+        <circle cx="162.4" cy="101.8" r="3.55"/>
+        <circle cx="173.0" cy="101.8" r="3.55"/>
+        <circle cx="130.6" cy="112.4" r="3.55"/>
+        <circle cx="173.0" cy="112.4" r="3.55"/>
+        <circle cx="130.6" cy="123.0" r="3.55"/>
+        <circle cx="173.0" cy="123.0" r="3.55"/>
+        <circle cx="130.6" cy="133.6" r="3.55"/>
+        <circle cx="173.0" cy="133.6" r="3.55"/>
+      </g>
+      <g class="glyph-ch gc-1">
+        <circle cx="200.6" cy="70.0" r="3.55"/>
+        <circle cx="243.0" cy="70.0" r="3.55"/>
+        <circle cx="200.6" cy="80.6" r="3.55"/>
+        <circle cx="243.0" cy="80.6" r="3.55"/>
+        <circle cx="211.2" cy="91.2" r="3.55"/>
+        <circle cx="232.4" cy="91.2" r="3.55"/>
+        <circle cx="221.8" cy="101.8" r="3.55"/>
+        <circle cx="221.8" cy="112.4" r="3.55"/>
+        <circle cx="221.8" cy="123.0" r="3.55"/>
+        <circle cx="221.8" cy="133.6" r="3.55"/>
+      </g>
+      <g class="glyph-ch gc-2">
+        <circle cx="270.5" cy="70.0" r="3.55"/>
+        <circle cx="312.9" cy="70.0" r="3.55"/>
+        <circle cx="270.5" cy="80.6" r="3.55"/>
+        <circle cx="312.9" cy="80.6" r="3.55"/>
+        <circle cx="270.5" cy="91.2" r="3.55"/>
+        <circle cx="312.9" cy="91.2" r="3.55"/>
+        <circle cx="270.5" cy="101.8" r="3.55"/>
+        <circle cx="312.9" cy="101.8" r="3.55"/>
+        <circle cx="270.5" cy="112.4" r="3.55"/>
+        <circle cx="312.9" cy="112.4" r="3.55"/>
+        <circle cx="270.5" cy="123.0" r="3.55"/>
+        <circle cx="312.9" cy="123.0" r="3.55"/>
+        <circle cx="281.1" cy="133.6" r="3.55"/>
+        <circle cx="291.7" cy="133.6" r="3.55"/>
+        <circle cx="302.3" cy="133.6" r="3.55"/>
+      </g>
+      <g class="glyph-ch gc-3">
+        <circle cx="351.1" cy="70.0" r="3.55"/>
+        <circle cx="361.7" cy="70.0" r="3.55"/>
+        <circle cx="372.3" cy="70.0" r="3.55"/>
+        <circle cx="382.9" cy="70.0" r="3.55"/>
+        <circle cx="340.5" cy="80.6" r="3.55"/>
+        <circle cx="340.5" cy="91.2" r="3.55"/>
+        <circle cx="351.1" cy="101.8" r="3.55"/>
+        <circle cx="361.7" cy="101.8" r="3.55"/>
+        <circle cx="372.3" cy="101.8" r="3.55"/>
+        <circle cx="382.9" cy="112.4" r="3.55"/>
+        <circle cx="382.9" cy="123.0" r="3.55"/>
+        <circle cx="340.5" cy="133.6" r="3.55"/>
+        <circle cx="351.1" cy="133.6" r="3.55"/>
+        <circle cx="361.7" cy="133.6" r="3.55"/>
+        <circle cx="372.3" cy="133.6" r="3.55"/>
+      </g>
+      <g class="glyph-ch gc-4">
+        <circle cx="410.5" cy="70.0" r="3.55"/>
+        <circle cx="452.9" cy="70.0" r="3.55"/>
+        <circle cx="410.5" cy="80.6" r="3.55"/>
+        <circle cx="452.9" cy="80.6" r="3.55"/>
+        <circle cx="410.5" cy="91.2" r="3.55"/>
+        <circle cx="452.9" cy="91.2" r="3.55"/>
+        <circle cx="410.5" cy="101.8" r="3.55"/>
+        <circle cx="421.1" cy="101.8" r="3.55"/>
+        <circle cx="431.7" cy="101.8" r="3.55"/>
+        <circle cx="442.3" cy="101.8" r="3.55"/>
+        <circle cx="452.9" cy="101.8" r="3.55"/>
+        <circle cx="410.5" cy="112.4" r="3.55"/>
+        <circle cx="452.9" cy="112.4" r="3.55"/>
+        <circle cx="410.5" cy="123.0" r="3.55"/>
+        <circle cx="452.9" cy="123.0" r="3.55"/>
+        <circle cx="410.5" cy="133.6" r="3.55"/>
+        <circle cx="452.9" cy="133.6" r="3.55"/>
+      </g>
+      <g class="glyph-ch gc-5">
+        <circle cx="514.3" cy="70.0" r="3.55"/>
+        <circle cx="524.9" cy="70.0" r="3.55"/>
+        <circle cx="535.5" cy="70.0" r="3.55"/>
+        <circle cx="546.1" cy="70.0" r="3.55"/>
+        <circle cx="514.3" cy="80.6" r="3.55"/>
+        <circle cx="556.7" cy="80.6" r="3.55"/>
+        <circle cx="514.3" cy="91.2" r="3.55"/>
+        <circle cx="556.7" cy="91.2" r="3.55"/>
+        <circle cx="514.3" cy="101.8" r="3.55"/>
+        <circle cx="524.9" cy="101.8" r="3.55"/>
+        <circle cx="535.5" cy="101.8" r="3.55"/>
+        <circle cx="546.1" cy="101.8" r="3.55"/>
+        <circle cx="514.3" cy="112.4" r="3.55"/>
+        <circle cx="514.3" cy="123.0" r="3.55"/>
+        <circle cx="514.3" cy="133.6" r="3.55"/>
+      </g>
+      <g class="glyph-ch gc-6">
+        <circle cx="594.9" cy="70.0" r="3.55"/>
+        <circle cx="605.5" cy="70.0" r="3.55"/>
+        <circle cx="616.1" cy="70.0" r="3.55"/>
+        <circle cx="584.3" cy="80.6" r="3.55"/>
+        <circle cx="626.7" cy="80.6" r="3.55"/>
+        <circle cx="584.3" cy="91.2" r="3.55"/>
+        <circle cx="626.7" cy="91.2" r="3.55"/>
+        <circle cx="584.3" cy="101.8" r="3.55"/>
+        <circle cx="594.9" cy="101.8" r="3.55"/>
+        <circle cx="605.5" cy="101.8" r="3.55"/>
+        <circle cx="616.1" cy="101.8" r="3.55"/>
+        <circle cx="626.7" cy="101.8" r="3.55"/>
+        <circle cx="584.3" cy="112.4" r="3.55"/>
+        <circle cx="626.7" cy="112.4" r="3.55"/>
+        <circle cx="584.3" cy="123.0" r="3.55"/>
+        <circle cx="626.7" cy="123.0" r="3.55"/>
+        <circle cx="584.3" cy="133.6" r="3.55"/>
+        <circle cx="626.7" cy="133.6" r="3.55"/>
+      </g>
+      <g class="glyph-ch gc-7">
+        <circle cx="654.3" cy="70.0" r="3.55"/>
+        <circle cx="664.9" cy="70.0" r="3.55"/>
+        <circle cx="675.5" cy="70.0" r="3.55"/>
+        <circle cx="686.1" cy="70.0" r="3.55"/>
+        <circle cx="696.7" cy="70.0" r="3.55"/>
+        <circle cx="675.5" cy="80.6" r="3.55"/>
+        <circle cx="675.5" cy="91.2" r="3.55"/>
+        <circle cx="675.5" cy="101.8" r="3.55"/>
+        <circle cx="675.5" cy="112.4" r="3.55"/>
+        <circle cx="675.5" cy="123.0" r="3.55"/>
+        <circle cx="675.5" cy="133.6" r="3.55"/>
+      </g>
+      <g class="glyph-ch gc-8">
+        <circle cx="724.2" cy="70.0" r="3.55"/>
+        <circle cx="734.8" cy="70.0" r="3.55"/>
+        <circle cx="745.4" cy="70.0" r="3.55"/>
+        <circle cx="734.8" cy="80.6" r="3.55"/>
+        <circle cx="734.8" cy="91.2" r="3.55"/>
+        <circle cx="734.8" cy="101.8" r="3.55"/>
+        <circle cx="734.8" cy="112.4" r="3.55"/>
+        <circle cx="734.8" cy="123.0" r="3.55"/>
+        <circle cx="724.2" cy="133.6" r="3.55"/>
+        <circle cx="734.8" cy="133.6" r="3.55"/>
+        <circle cx="745.4" cy="133.6" r="3.55"/>
+      </g>
+      <g class="glyph-ch gc-9">
+        <circle cx="773.0" cy="70.0" r="3.55"/>
+        <circle cx="773.0" cy="80.6" r="3.55"/>
+        <circle cx="773.0" cy="91.2" r="3.55"/>
+        <circle cx="773.0" cy="101.8" r="3.55"/>
+        <circle cx="773.0" cy="112.4" r="3.55"/>
+        <circle cx="773.0" cy="123.0" r="3.55"/>
+        <circle cx="773.0" cy="133.6" r="3.55"/>
+        <circle cx="783.6" cy="133.6" r="3.55"/>
+        <circle cx="794.2" cy="133.6" r="3.55"/>
+        <circle cx="804.8" cy="133.6" r="3.55"/>
+        <circle cx="815.4" cy="133.6" r="3.55"/>
+      </g>
+      <!-- Signature Nothing Red blinking pixel period -->
+      <circle class="glyph-cursor" cx="829.4" cy="133.6" r="3.55"/>
+    </g>
+
+    <!-- Dashed Hairline Rule + Traveling Glyph Scan Beam -->
+    <line x1="127" y1="153" x2="833" y2="153" stroke="#D4D4D8" stroke-width="1" stroke-dasharray="2 4"/>
+    <g clip-path="url(#rule-clip-light)">
+      <rect class="scan-beam" x="127" y="152" width="72" height="2" rx="1" fill="#0A0A0B"/>
+    </g>
+
+    <!-- Bottom Telemetry Strip (Full-width Balanced) -->
+    <text x="34" y="203" class="mono telemetry">LOC: <tspan class="telemetry-strong">TERMINAL</tspan></text>
+    <rect class="term-cursor" x="119.5" y="202.2" width="5.8" height="1.4"/>
+    <text x="480" y="203" text-anchor="middle" class="mono telemetry-strong" style="letter-spacing: 0.11em;">DISTRIBUTED SYSTEMS · DATA PIPELINES · APPLIED AI/ML</text>
+
+    <!-- Breathing Nothing Red Status Indicator (Right Cluster) -->
+    <circle class="status-ring" cx="814" cy="200" r="3" fill="none" stroke="#D71921" stroke-width="1"/>
+    <circle class="status-dot" cx="814" cy="200" r="3" fill="#D71921"/>
+    <text x="926" y="203" text-anchor="end" class="mono telemetry">STATUS: <tspan class="telemetry-strong">BUILDING</tspan></text>
+  </g>
+
+  <!-- Crisp Outer 1px Hairline Border -->
+  <rect x="0.5" y="0.5" width="959" height="219" rx="6" ry="6" fill="none" stroke="#D4D4D8" stroke-width="1"/>
+</svg>
