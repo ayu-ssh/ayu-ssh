@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header.svg" />
   <img alt="AYUSH PATIL — Data Systems, Distributed Pipelines, Applied AI/ML" src="./assets/header.svg" width="100%" />
 </picture>
 
